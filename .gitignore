@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# TypeScript compiled output
+dist/
+
+# Environment files
+.env
+.env.local
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor artifacts
+.vscode/
+*.swp
+*.swo
+
+# NOTE: results/ HTML files are intentionally NOT gitignored.
+# Crawled HTML output is committed so reviewers can inspect it without running the project.
+
+# The verification report is runtime output — regenerated on every run.
+results/report.json
